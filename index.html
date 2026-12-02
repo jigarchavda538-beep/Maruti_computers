@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Maruti Computers | Digital Document Services</title>
+<style>
+:root{--navy:#101b35;--blue:#2457d6;--cyan:#21b8c8;--ink:#17233d;--muted:#65718a;--bg:#f4f7fc;--line:#e5eaf3;--white:#fff;--gold:#e7b85b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{background:rgba(16,27,53,.97);color:white;position:sticky;top:0;z-index:20;box-shadow:0 8px 28px #0c173022}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.4px}.logo{width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),#3671ed);display:grid;place-items:center;font-size:20px;box-shadow:0 6px 18px #21b8c855}.brand small{display:block;color:#aebbd4;font-size:10px;letter-spacing:2px;font-weight:600;margin-top:2px}.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;color:#dce5f7}.navlinks a:hover{color:#65e0e4}.navbtn,.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.navbtn,.primary{background:linear-gradient(120deg,var(--blue),#397be9);color:white;box-shadow:0 8px 20px #2457d633}.btn:hover,.navbtn:hover{transform:translateY(-2px)}.secondary{background:#eaf1ff;color:#214db5}.ghost{border:1px solid #dbe4f3;background:white;color:var(--ink)}
+.hero{background:radial-gradient(circle at 85% 20%,#2457d655,transparent 27%),linear-gradient(120deg,#101b35,#172b55 65%,#164a70);color:white;padding:76px 0 88px;overflow:hidden;position:relative}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #ffffff38;background:#ffffff12;border-radius:30px;color:#bdeff1;font-size:12px;font-weight:700;letter-spacing:.6px}.hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.06;letter-spacing:-2px;margin:22px 0 16px}.hero h1 span{color:#62dce1}.hero p{color:#c5d1e7;line-height:1.8;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.hero .secondary{background:#ffffff16;color:white;border:1px solid #ffffff38}.hero-art{min-height:330px;display:grid;place-items:center;position:relative}.orbit{width:290px;height:290px;border:1px solid #ffffff38;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 80px #21b8c822}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed #ffffff30;border-radius:50%;inset:27px}.orbit:after{inset:58px}.shield{width:142px;height:160px;clip-path:polygon(50% 0,94% 17%,88% 70%,50% 100%,12% 70%,6% 17%);background:linear-gradient(145deg,#2bd1d0,#3471ed);display:grid;place-items:center;font-size:54px;filter:drop-shadow(0 15px 25px #0005)}.float{position:absolute;background:#fff;color:#1b2b4a;border-radius:14px;padding:12px 15px;box-shadow:0 14px 35px #0003;font-size:12px;font-weight:800}.float.one{top:30px;right:0}.float.two{bottom:35px;left:0}.float b{display:block;color:#2782bf;font-size:10px;margin-top:4px}
+.trust{margin-top:-28px;position:relative;z-index:2}.trust-grid{background:white;border-radius:18px;box-shadow:0 12px 35px #152b5012;display:grid;grid-template-columns:repeat(3,1fr);padding:22px}.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;border-right:1px solid var(--line)}.trust-item:last-child{border:0}.trust-icon{width:42px;height:42px;border-radius:12px;background:#edf6ff;display:grid;place-items:center;font-size:20px}.trust-item strong{display:block;font-size:13px}.trust-item small{color:var(--muted);font-size:11px}
+section{padding:76px 0}.section-head{text-align:center;max-width:660px;margin:0 auto 34px}.kicker{color:var(--blue);font-size:11px;font-weight:850;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(27px,3vw,38px);margin:10px 0;color:var(--navy);letter-spacing:-.8px}.section-head p{color:var(--muted);line-height:1.7;font-size:14px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 24px #152b5008;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 18px 35px #152b5015}.service-icon{width:55px;height:55px;border-radius:16px;background:#edf3ff;display:grid;place-items:center;font-size:26px}.service:nth-child(2) .service-icon{background:#e9fbf8}.service:nth-child(3) .service-icon{background:#fff5e7}.service h3{margin:19px 0 8px;font-size:19px}.service p{color:var(--muted);font-size:13px;line-height:1.7;min-height:44px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 20px}.tag{font-size:10px;color:#38517f;background:#f0f4fb;padding:7px 9px;border-radius:8px;font-weight:700}.service button{width:100%}
+.booking-area{background:#edf3fb}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}.booking-info{background:linear-gradient(145deg,#101b35,#1e477a);color:white;border-radius:22px;padding:30px;position:sticky;top:100px}.booking-info h3{font-size:25px;margin:10px 0}.booking-info p{color:#c3d0e6;font-size:13px;line-height:1.8}.steps{margin-top:25px;display:grid;gap:18px}.step{display:flex;gap:12px;align-items:flex-start}.step-no{width:28px;height:28px;border-radius:9px;background:#ffffff20;display:grid;place-items:center;color:#7ce4e3;font-weight:800;font-size:12px;flex-shrink:0}.step strong{font-size:13px}.step small{display:block;color:#bdcbe0;margin-top:3px;font-size:11px}.form-card{background:white;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 10px 30px #152b5009}.form-card h3{margin:0 0 6px;font-size:22px}.form-card>p{margin:0 0 22px;color:var(--muted);font-size:12px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:800;color:#34415c}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe6f0;border-radius:10px;padding:12px 13px;background:#fbfcff;color:var(--ink);outline:none;font-size:13px}.field input:focus,.field select:focus,.field textarea:focus{border-color:#4779e8;box-shadow:0 0 0 3px #4779e81a}.field textarea{min-height:75px;resize:vertical}.hint{font-size:10px;color:#7b879d;line-height:1.5}.checkline{display:flex;align-items:flex-start;gap:9px;font-size:11px;color:var(--muted);line-height:1.5}.checkline input{margin-top:2px}.form-card .btn{margin-top:18px;width:100%}.notice{padding:12px 14px;background:#fff8e9;border:1px solid #f5e2b9;border-radius:10px;color:#74551b;font-size:11px;line-height:1.6;margin:17px 0}
+.track-card{max-width:690px;margin:auto;background:white;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 12px 30px #152b5009}.track-row{display:flex;gap:10px}.track-row input{flex:1;min-width:0;border:1px solid #dfe6f0;border-radius:11px;padding:13px}.track-result{margin-top:18px;padding:15px;border-radius:12px;background:#f3f7ff;font-size:13px;display:none}.status-steps{display:flex;justify-content:space-between;margin-top:18px;gap:6px}.status-step{text-align:center;flex:1;font-size:10px;color:#8290a8}.status-step i{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#dfe6f2;margin:0 auto 7px;font-style:normal}.status-step.active{color:#2457d6;font-weight:800}.status-step.active i{background:#2457d6;color:white}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{padding:22px;background:white;border:1px solid var(--line);border-radius:16px}.feature span{font-size:23px}.feature h4{margin:12px 0 7px}.feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.contact{background:#101b35;color:white;padding:50px 0}.contact-grid{display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{margin:0 0 8px;font-size:28px}.contact p{color:#b9c7df;margin:0;font-size:13px}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}.contact .ghost{background:transparent;color:white;border-color:#ffffff55}
+footer{background:#0b1429;color:#aebbd2;padding:28px 0;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}.footlinks{display:flex;gap:16px;flex-wrap:wrap}.disclaimer{margin-top:17px;padding-top:16px;border-top:1px solid #ffffff1a;line-height:1.7;color:#8f9db5}
+.modal{position:fixed;inset:0;background:#091329a8;display:none;place-items:center;z-index:50;padding:20px}.modal.show{display:grid}.modal-box{background:white;border-radius:18px;padding:25px;max-width:420px;width:100%;box-shadow:0 20px 60px #0004}.modal-box h3{margin:0 0 8px}.modal-box p{font-size:13px;color:var(--muted);line-height:1.7}.modal-box button{width:100%;margin-top:10px}
+@media(max-width:800px){.navlinks{display:none}.hero{padding:55px 0 75px}.hero-grid{grid-template-columns:1fr;gap:15px}.hero-art{min-height:260px}.orbit{width:230px;height:230px}.trust-grid{padding:15px;gap:10px}.trust-item{justify-content:flex-start}.trust-item small{display:none}.services{grid-template-columns:1fr}.service p{min-height:0}.booking-grid{grid-template-columns:1fr}.booking-info{position:static}.features{grid-template-columns:1fr 1fr}.contact-grid{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.nav{height:66px}.brand{font-size:13px}.logo{width:38px;height:38px}.navbtn{padding:10px 12px;font-size:11px}.hero h1{letter-spacing:-1px}.hero-art{min-height:225px}.orbit{width:205px;height:205px}.shield{width:110px;height:128px}.float.one{right:-5px;top:8px}.float.two{left:-5px;bottom:12px}.trust-grid{grid-template-columns:1fr;gap:12px}.trust-item{border:0;justify-content:flex-start}.trust-item small{display:block}.form-card{padding:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.features{grid-template-columns:1fr}.track-row{flex-direction:column}.status-steps{font-size:9px}.contact h2{font-size:24px}section{padding:58px 0}}
+
+#admin table th,#admin table td{border-bottom:1px solid #e8edf5;text-align:left;vertical-align:middle}
+#admin table select{max-width:150px;border:1px solid #dfe6f0;border-radius:8px;padding:8px;background:white;font-size:11px}
+.admin-status{display:inline-block;padding:6px 8px;border-radius:20px;background:#eef3ff;color:#2855b8;font-weight:750;font-size:10px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#home"><span class="logo">✦</span><span>MARUTI COMPUTERS<small>DIGITAL DOCUMENT SERVICES</small></span></a>
+ <nav class="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#booking">Book Appointment</a><a href="#track">Track Status</a><a href="/admin">Admin Login</a><a href="#contact">Contact</a></nav>
+ <a class="navbtn" href="#booking">Book Now ↗</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><span class="eyebrow">✦ YOUR DIGITAL SERVICE PARTNER</span>
+ <h1>Important documents,<br><span>made simpler.</span></h1>
+ <p>Get assistance with PAN Card, Aadhaar and Voter ID related services. Choose a service, request an appointment and let our team guide you through the next steps.</p>
+ <div class="hero-actions"><a class="btn primary" href="#services">Explore Services →</a><a class="btn secondary" href="#booking">Book an Appointment</a></div>
+ </div>
+ <div class="hero-art"><div class="orbit"><div class="shield">✓</div></div><div class="float one">SECURE PROCESS<b>Privacy-first guidance</b></div><div class="float two">EASY APPOINTMENTS<b>Simple booking experience</b></div></div>
+</div></section>
+
+<div class="wrap trust"><div class="trust-grid">
+ <div class="trust-item"><span class="trust-icon">🧭</span><div><strong>Guided Assistance</strong><small>Help understanding the process</small></div></div>
+ <div class="trust-item"><span class="trust-icon">📅</span><div><strong>Appointment Requests</strong><small>Choose a preferred time slot</small></div></div>
+ <div class="trust-item"><span class="trust-icon">🔎</span><div><strong>Application Updates</strong><small>Check your request status</small></div></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+ <div class="section-head"><span class="kicker">OUR SERVICES</span><h2>Document services, all in one place</h2><p>Select the service you need. Available options and required documents can vary by official rules and your individual case.</p></div>
+ <div class="services">
+  <article class="service"><div class="service-icon">🪪</div><h3>PAN Card Assistance</h3><p>Guidance for a new PAN application or eligible correction requests.</p><div class="tags"><span class="tag">New PAN</span><span class="tag">Name Correction</span><span class="tag">Other Updates</span></div><button class="btn secondary" onclick="chooseService('PAN Card')">Select PAN Service →</button></article>
+  <article class="service"><div class="service-icon">🧾</div><h3>Aadhaar Assistance</h3><p>Guidance on available Aadhaar update services and official appointment steps.</p><div class="tags"><span class="tag">Update Guidance</span><span class="tag">Address</span><span class="tag">Mobile / Photo</span></div><button class="btn secondary" onclick="chooseService('Aadhaar Card')">Select Aadhaar Service →</button></article>
+  <article class="service"><div class="service-icon">🗳️</div><h3>Voter ID Assistance</h3><p>Help navigating new voter registration and eligible voter record corrections.</p><div class="tags"><span class="tag">New Registration</span><span class="tag">Correction</span><span class="tag">Duplicate Guidance</span></div><button class="btn secondary" onclick="chooseService('Voter ID')">Select Voter ID →</button></article>
+ </div>
+</div></section>
+
+<section class="booking-area" id="booking"><div class="wrap">
+ <div class="section-head"><span class="kicker">GET STARTED</span><h2>Request an appointment</h2><p>Share your preferred service and contact details. Submit an appointment request. The service desk will contact you to confirm availability.</p></div>
+ <div class="booking-grid">
+  <aside class="booking-info"><span class="eyebrow">HOW IT WORKS</span><h3>A simple 3-step process</h3><p>Send an appointment request, speak with the service desk and follow the official process for your selected document.</p>
+   <div class="steps"><div class="step"><span class="step-no">01</span><div><strong>Choose your service</strong><small>Select PAN, Aadhaar or Voter ID assistance</small></div></div><div class="step"><span class="step-no">02</span><div><strong>Request a time slot</strong><small>Enter your preferred date and contact details</small></div></div><div class="step"><span class="step-no">03</span><div><strong>Receive guidance</strong><small>Our service desk can confirm the next steps</small></div></div></div>
+   <div class="notice">Never share OTPs, passwords or unnecessary identity details. Verify requirements through the official government portal.</div>
+  </aside>
+  <form class="form-card" id="bookingForm">
+   <h3>Appointment details</h3><p>Fields marked * are required.</p>
+   <div class="form-grid">
+    <div class="field"><label for="fullname">Full Name *</label><input id="fullname" required maxlength="70" placeholder="Enter your name"></div>
+    <div class="field"><label for="mobile">Mobile Number *</label><input id="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></div>
+    <div class="field"><label for="email">Email (optional)</label><input id="email" type="email" placeholder="you@example.com"></div>
+    <div class="field"><label for="service">Select Service *</label><select id="service" required><option value="">Choose service</option><option>PAN Card</option><option>Aadhaar Card</option><option>Voter ID</option></select></div>
+    <div class="field"><label for="requestType">Request Type *</label><select id="requestType" required><option value="">Choose type</option><option>New Application</option><option>Name Correction</option><option>Address Change</option><option>Other Update</option><option>Duplicate / Replacement Guidance</option></select></div>
+    <div class="field"><label for="date">Preferred Date *</label><input id="date" type="date" required></div>
+    <div class="field"><label for="slot">Preferred Time Slot *</label><select id="slot" required><option value="">Select a slot</option><option>10:00 AM – 11:00 AM</option><option>11:00 AM – 12:00 PM</option><option>12:00 PM – 01:00 PM</option><option>02:00 PM – 03:00 PM</option><option>03:00 PM – 04:00 PM</option><option>04:00 PM – 05:00 PM</option></select></div>
+    <div class="field"><label for="contactMode">Preferred Contact</label><select id="contactMode"><option>Phone Call</option><option>WhatsApp</option><option>Email</option></select></div>
+    <div class="field full"><label for="message">Additional Note (optional)</label><textarea id="message" maxlength="300" placeholder="Tell us briefly what assistance you need. Do not enter Aadhaar/PAN numbers or sensitive details."></textarea></div>
+    <div class="field full"><label class="checkline"><input type="checkbox" required> I agree that this is an appointment enquiry only and understand that my request is not an official government application.</label></div>
+   </div>
+   <button class="btn primary" type="submit">Submit Appointment Request →</button>
+   <p class="hint" style="margin-top:10px">Please do not enter Aadhaar/PAN numbers, OTPs, passwords or upload identity document scans through this enquiry form.</p>
+  </form>
+ </div>
+</div></section>
+
+<section id="track"><div class="wrap"><div class="section-head"><span class="kicker">APPLICATION UPDATES</span><h2>Track your request</h2><p>Enter the reference number you received after submitting your appointment request.</p></div>
+ <div class="track-card"><div class="track-row"><input id="trackId" placeholder="e.g. MC-DEMO-1234" aria-label="Demo reference number"><button class="btn primary" onclick="trackRequest()">Track Request</button></div><div class="track-result" id="trackResult"></div></div>
+</div></section>
+
+<section style="background:#edf3fb"><div class="wrap"><div class="section-head"><span class="kicker">WHY MARUTI COMPUTERS</span><h2>Designed around clarity and convenience</h2><p>A straightforward service experience with clear communication at every step.</p></div>
+ <div class="features">
+  <div class="feature"><span>🧑‍💻</span><h4>Personal Assistance</h4><p>Get help understanding the process and preparing for your appointment.</p></div>
+  <div class="feature"><span>📋</span><h4>Clear Requirements</h4><p>Check the latest official document requirements before proceeding.</p></div>
+  <div class="feature"><span>🔐</span><h4>Privacy Awareness</h4><p>We encourage safe handling of personal information and secure channels.</p></div>
+  <div class="feature"><span>🕒</span><h4>Preferred Time Slots</h4><p>Send a preferred appointment time for confirmation by the service desk.</p></div>
+  <div class="feature"><span>📍</span><h4>Local Service Desk</h4><p>Add your verified business address and opening hours before publishing.</p></div>
+  <div class="feature"><span>💬</span><h4>Direct Communication</h4><p>Contact the service desk for availability, charges and next steps.</p></div>
+ </div>
+</div></section>
+
+
+<section id="official"><div class="wrap"><div class="section-head"><span class="kicker">OFFICIAL RESOURCES</span><h2>Always verify on official portals</h2><p>Maruti Computers is an independent private facilitation service and is not a government website or government office.</p></div>
+ <div class="features">
+  <div class="feature"><span>🪪</span><h4>UIDAI – Aadhaar</h4><p>Use the official UIDAI website for Aadhaar information and services.</p><a class="btn secondary" style="margin-top:14px" target="_blank" rel="noopener" href="https://uidai.gov.in/">Visit UIDAI ↗</a></div>
+  <div class="feature"><span>📄</span><h4>Income Tax – PAN</h4><p>Check current PAN application and correction routes through official-authorised providers.</p><a class="btn secondary" style="margin-top:14px" target="_blank" rel="noopener" href="https://www.incometax.gov.in/">Visit Income Tax ↗</a></div>
+  <div class="feature"><span>🗳️</span><h4>Voters’ Service Portal</h4><p>Use the Election Commission portal for voter registration and electoral services.</p><a class="btn secondary" style="margin-top:14px" target="_blank" rel="noopener" href="https://voters.eci.gov.in/">Visit Voters Portal ↗</a></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><h2>Need help with a document service?</h2><p>📞 <a href="tel:+919265578441" style="color:#fff;font-weight:800">+91 9265578441</a><br>📍 <a href="https://www.google.com/maps/search/?api=1&query=Near+Nayra+Pump%2C+Ranavav%2C+Gujarat+360550" target="_blank" rel="noopener" style="color:#b9d8ff">Near Nayra Pump, Ranavav – 360550 ↗</a></p></div><div class="contact-actions"><a class="btn primary" href="https://wa.me/919265578441?text=Hello%20Maruti%20Computers%2C%20I%20need%20help%20with%20document%20services." target="_blank" rel="noopener">WhatsApp Us ↗</a><a class="btn ghost" href="tel:+919265578441">Call +91 9265578441</a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><strong>MARUTI COMPUTERS</strong><br>Digital Document Services<br><span style="display:inline-block;margin-top:7px">📞 +91 9265578441<br>📍 Near Nayra Pump, Ranavav – 360550</span></div><div class="footlinks"><a href="#services">Services</a><a href="#booking">Appointment</a><a href="#track">Track Status</a><a href="#official">Official Portals</a></div></div><div class="disclaimer"><strong>Important:</strong> Maruti Computers is a private facilitation service and is not affiliated with UIDAI, the Election Commission of India, the Income Tax Department or any government authority. Government services, eligibility, fees, document rules and processing times are determined by the relevant authority. Do not submit Aadhaar/PAN numbers, OTPs, passwords or identity document scans through this demo website. A production website must use HTTPS, secure backend storage, access controls, a retention policy and a reviewed privacy policy before collecting any personal documents.</div><div style="margin-top:16px">© <span id="year"></span> Maruti Computers. All rights reserved.</div></div></footer>
+
+<div class="modal" id="modal"><div class="modal-box"><h3>Appointment request received</h3><p id="modalText"></p><p><strong>Important:</strong> Your appointment request has been sent to Maruti Computers. Keep your reference number for tracking.</p><button class="btn primary" onclick="closeModal()">Got it</button></div></div>
+<script>
+const $=id=>document.getElementById(id);
+$('date').min=new Date().toISOString().split('T')[0];
+$('year').textContent=new Date().getFullYear();
+function chooseService(name){$('service').value=name;$('booking').scrollIntoView({behavior:'smooth'});}
+$('bookingForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const payload={
+  name:$('fullname').value.trim(),
+  mobile:$('mobile').value.trim(),
+  email:$('email').value.trim(),
+  service:$('service').value,
+  requestType:$('requestType').value,
+  date:$('date').value,
+  slot:$('slot').value,
+  contactMode:$('contactMode').value,
+  note:$('message').value.trim()
+ };
+ const button=e.target.querySelector('button[type="submit"]');
+ button.disabled=true;button.textContent='Submitting…';
+ try{
+  const response=await fetch('/api/appointments',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  const result=await response.json();
+  if(!response.ok)throw new Error(result.error||'Could not submit your request.');
+  $('modalText').textContent='Your appointment enquiry has been received. Your reference number is '+result.reference+'. Keep it safe to track your request.';
+  $('modal').classList.add('show');$('trackId').value=result.reference;e.target.reset();
+ }catch(err){alert(err.message||'Network error. Please try again or call Maruti Computers.');}
+ finally{button.disabled=false;button.textContent='Submit Appointment Request →';}
+});
+async function trackRequest(){
+ const ref=$('trackId').value.trim().toUpperCase(),box=$('trackResult');
+ box.style.display='block';box.textContent='Checking request…';
+ try{
+  const response=await fetch('/api/track/'+encodeURIComponent(ref));
+  const result=await response.json();
+  if(!response.ok)throw new Error(result.error||'No matching request found.');
+  const item=result.appointment;
+  const stages=['Enquiry received','Processing','Completed'];
+  const active=stages.indexOf(item.status);
+  box.innerHTML='<strong>'+escapeHtml(item.service)+' – '+escapeHtml(item.status)+'</strong><br>Reference: '+escapeHtml(item.reference)+'<br>Appointment preference: '+escapeHtml(item.date)+' · '+escapeHtml(item.slot)+'<div class="status-steps">'+stages.map((s,i)=>'<div class="status-step '+(i<=active?'active':'')+'"><i>'+(i<active?'✓':i+1)+'</i>'+s+'</div>').join('')+'</div>';
+ }catch(err){box.textContent=err.message;}
+}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function closeModal(){$('modal').classList.remove('show');}
+$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal();});
+</script>
+</body></html>
